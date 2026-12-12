@@ -52,8 +52,3 @@ All you need to do is attach a watch event to the v-model value, but if that's n
   @changed="changed"
 />
 ```
-
-## Help links: 
-- If my solution was helpful to you, please give me a star on [Github](https://github.com/Venegrad/vue3-code-input) or get my day better with: 
-- USDT TRC20: `TKXybH3YoFvT5h8bQFLdkDBtiXA65y7xaB`
-- USDT ERC20: `0xc3efeB4825E350eE5D6B032Aa1dE144B09B5bB0D`

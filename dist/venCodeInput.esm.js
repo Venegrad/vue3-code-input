@@ -162,9 +162,7 @@ function render(_ctx, _cache, $props, $setup, $data, $options) {
       "onUpdate:modelValue": $event => $data.innerValue[ind] = $event,
       onInput: $event => $options.goChange($event, $data.innerValue[ind], ind),
       onClick: _cache[0] || (_cache[0] = $event => $data.innerError = null),
-      onPaste: _cache[1] || (_cache[1] = function () {
-        return $options.pasteEvent && $options.pasteEvent(...arguments);
-      }),
+      onPaste: _cache[1] || (_cache[1] = (...args) => $options.pasteEvent && $options.pasteEvent(...args)),
       onKeydown: withKeys($event => $options.backEvent($event, ind), ["backspace"]),
       ref_for: true,
       ref: "codeInput"
